@@ -37,5 +37,5 @@ jupyter notebook polio_analysis.ipynb
 
 ---
 
-**Muhammad Masoom Khan** — Data Analyst | MSF Holland  
+**Muhammad Masoom Khan**
 [Portfolio](https://masoom-khan.github.io) · [LinkedIn](https://www.linkedin.com/in/muhammadmasoomkhan/)
